@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updated": "2026-01-21",
+  "promises": [
+    {
+      "id": "pr_anxiety_01",
+      "topic": "anxiety",
+      "title": "When You Feel Overwhelmed",
+      "duration_sec": 150,
+      "audio_url": "https://drive.google.com/uc?export=download&id=1HUUZZXSFNqU5Y0ZK4YT7p2mMrQ4DdCvE",
+      "verses": [
+        "Philippians 4:6–7",
+        "Isaiah 41:10",
+        "Matthew 6:34"
+      ],
+      "short_prompt": "When your chest feels tight"
+    }
+  ],
+  "stories": []
+}
